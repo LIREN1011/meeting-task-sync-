@@ -1,0 +1,37 @@
+{
+  "id": "meeting-task-sync",
+  "name": "Meeting Task Sync（会议纪要待办增量同步）",
+  "version": "1.0.0",
+  "plugin_type": "tool",
+  "description": "Parse multi-revision meeting notes into an idempotent, preview-first, audit-logged task backlog with conflict warnings, rollback, and Markdown/CSV/JSON export.",
+  "description_i18n": {
+    "zh": "将多版本会议纪要增量解析为待办任务库：两阶段预览确认、幂等去重、字段级变更追踪、异常/冲突预警、一键回滚与 Markdown/CSV/JSON 导出，零外部账号依赖。",
+    "en": "Parse multi-revision meeting notes into an idempotent, preview-first, audit-logged task backlog with conflict warnings, rollback, and Markdown/CSV/JSON export."
+  },
+  "author": "wang",
+  "entry": {
+    "backend": "main.py"
+  },
+  "dependencies": [],
+  "qwenpaw_version": {
+    "min": "2.0.0"
+  },
+  "sdk": {
+    "version": "1.2.0",
+    "capabilities": [
+      "tools",
+      "storage"
+    ]
+  },
+  "meta": {
+    "category": "productivity",
+    "tags": [
+      "meeting-notes",
+      "task-sync",
+      "workflow",
+      "audit-log",
+      "rollback",
+      "export"
+    ]
+  }
+}
